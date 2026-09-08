@@ -4,7 +4,7 @@
     "created_at" timestamp with time zone not null default now()
       );
 
-sscsdcdd
+sscsdcddcdcdc
 alter table "public"."tablefromui" enable row level security;
 
 CREATE UNIQUE INDEX tablefromui_pkey ON public.tablefromui USING btree (id);
